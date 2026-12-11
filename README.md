@@ -59,3 +59,7 @@ i will be asocial to most people, especially YOUR oomfs/friends if you really wa
 dont say that im "delusional" UNLESS if you specify that its a joke, after i call myself delusional as a joke - as an example, when i say "give into my delusions" you can make a joke off of that. 
 
 do not try to manipulate me/ feed me the wrong version of a story, yes i might lie to you to not get in trouble but its a defense mechanism, i prefer you to tell me the truth of the story, even if you had an arguement with one of my friends
+
+i have an online older brother......... if ur seeing this kit i love yo..
+
+i sometimes take arguements a bit too far whenever im mad AND im in one, where i say something without knowing how it will affect the other person, so if it does hurt you then tell me. .
