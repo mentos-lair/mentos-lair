@@ -34,8 +34,7 @@ ${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}☪︎ ִ ֶ֢࣪⋆  Person ⋆ Ality ᶻ 𝗓 𐰁‧}}$</summary>
-	<img width="2000<img width="3383" height="4247" alt="eae" src="https://github.com/user-attachments/assets/f8ceda9c-aecb-4c4c-9ea4-c44a71cf7bb1" />
-" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
+  <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
 	${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 	
 ${\textsf{\color{#00ff00}───⋆⋅ I have a contigent self worth. (that means that my self worth relies on other peoples opinions) }}$
