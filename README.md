@@ -25,18 +25,21 @@ ${\textsf{\color{#00ff00}───⋆⋅ i feel really uncomf having fem terms (
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}☪︎ ִ ֶ֢࣪⋆  Person ⋆ Ality ᶻ 𝗓 𐰁‧}}$</summary>
+	<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
 -wip
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}───⋆⋅ DO ☾ NOT ☾ INTERACT ⋅⋆───}}$</summary>
+	<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
 -wip
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}⋆｡˚ ☁︎ ˚｡⋆Gameshow ⋆ Art ｡˚☽˚｡⋆ }}$</summary>
+<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
   
 me and my dad.. as rainbowtime.         |  bun bun (because i have no other art of me and my dad ok)
 :-------------------------:|:-------------------------:
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f6da715e-d6f7-4d9a-8336-b8fe9a479965" /> |  <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/31fe00c9-ce15-44c1-b2c0-a4782e8b958f" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f6da715e-d6f7-4d9a-8336-b8fe9a479965" /> |  <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/31fe00c9-ce15-44c1-b2c0-a4782e8b958f" />
 
 ${\textsf{\color{#00FF00}ill add more when i draw more (ok ill add fanart too cuz i like this)}}$
 
