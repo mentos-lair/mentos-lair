@@ -18,10 +18,19 @@ ${\textsf{\color{#00ff00}‧₊˚⋆⁺₊⋅ proudly the canon son of mr. puzzl
 <details>
 <summary>${\textsf{\color{#00FF00}‧₊˚⋆⁺₊⋅ In ☾ fo ‧₊˚⋆⁺₊⋅}}$</summary>
   <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
+${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 
 ${\textsf{\color{#00ff00}───⋆⋅ i feel really uncomf having fem terms (she/her.etc) used on me}}$
   
-${\textsf{\color{#00ff00}───⋆⋅ i feel really uncomf having fem terms (she/her.etc) used on me}}$
+${\textsf{\color{#00ff00}───⋆⋅ demiboy, aroflux, recipromantic, panromantic, bellussexual}}$
+
+${\textsf{\color{#00ff00}───⋆⋅ my birthday is on may the 15th :P}}$
+
+${\textsf{\color{#00ff00}───⋆⋅ im an artistt... and a gay-mer (gamer) }}$
+
+${\textsf{\color{#00ff00}───⋆⋅ hungarian, but im way better in english, also learning german!!}}$
+
+${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}☪︎ ִ ֶ֢࣪⋆  Person ⋆ Ality ᶻ 𝗓 𐰁‧}}$</summary>
