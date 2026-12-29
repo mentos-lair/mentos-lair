@@ -1,7 +1,9 @@
 <p align=center>
 ${\textsf{\color{#FF0000}i was testing}}$
 <img width="1080" height="832" alt="image" src="https://github.com/user-attachments/assets/64f475e0-d750-4ec8-a36e-01c638331ba9" />
-
+  
+<p align=center>
+${\textsf{\color{#00ff00}───⋆⋅ he/him/his ₊˚⋆⁺₊ they/them/their/ ₊˚⋆⁺₊ tv/tvs/tvself ₊˚⋆⁺₊ eclipse/eclipses/eclipseself ₊˚⋆⁺₊ moon/moons/moonself⋅⋆───}}$
 <div align=center>
 <table>
   <tr>
