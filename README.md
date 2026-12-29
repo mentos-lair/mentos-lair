@@ -3,14 +3,25 @@ ${\textsf{\color{#FF0000}i was testing}}$
 <img width="1080" height="832" alt="image" src="https://github.com/user-attachments/assets/64f475e0-d750-4ec8-a36e-01c638331ba9" />
   
 <p align=center>
-${\textsf{\color{#00ff00}───⋆⋅ he/him/his ₊˚⋆⁺₊ they/them/their/ ₊˚⋆⁺₊ tv/tvs/tvself ₊˚⋆⁺₊ eclipse/eclipses/eclipseself ₊˚⋆⁺₊ moon/moons/moonself⋅⋆───}}$
+	${\textsf{\color{#00ff00}☪︎ ִ ֶ֢࣪⋆ Mentos, Mentally, Lunar, Yang, Vee, Astro, Waxwell}}$
+${\textsf{\color{#00ff00}───⋆⋅he/him/his ₊˚⋆⁺₊ they/them/their ₊˚⋆⁺₊ tv/tvs/tvself ₊˚⋆⁺₊ eclipse/eclipses/eclipseself ₊˚⋆⁺₊ moon/moons/moonself⋅⋆───}}$
+<p align=center>
+${\textsf{\color{#00ff00}⋆｡˚ ☁︎ ˚｡⋆Minor! dni under 12(if making brainrot jokes) ｡˚☽˚｡⋆ }}$
+	<p align=center>
+${\textsf{\color{#00ff00}‧₊˚⋆⁺₊⋅ feel uncomf with sharing my age unless if i know you- ‧₊˚⋆⁺₊⋅}}$
+<p align=center>
+${\textsf{\color{#00ff00}‧₊˚⋆⁺₊⋅ proudly the canon son of mr. puzzles! gameshow proven canon since day 1.‧₊˚⋆⁺₊⋅}}$
 <div align=center>
 <table>
   <tr>
     <th>
 <details>
 <summary>${\textsf{\color{#00FF00}‧₊˚⋆⁺₊⋅ In ☾ fo ‧₊˚⋆⁺₊⋅}}$</summary>
--wip
+  <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
+
+${\textsf{\color{#00ff00}───⋆⋅ i feel really uncomf having fem terms (she/her.etc) used on me}}$
+  
+${\textsf{\color{#00ff00}───⋆⋅ i feel really uncomf having fem terms (she/her.etc) used on me}}$
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}☪︎ ִ ֶ֢࣪⋆  Person ⋆ Ality ᶻ 𝗓 𐰁‧}}$</summary>
