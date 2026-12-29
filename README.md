@@ -1,6 +1,6 @@
 <p align=center>
 ${\textsf{\color{#FF0000}i was testing}}$
-<img width="1080" height="832" alt="image" src="https://github.com/user-attachments/assets/64f475e0-d750-4ec8-a36e-01c638331ba9" />
+	<img width="1000" height="1250" alt="eae" src="https://github.com/user-attachments/assets/060a382f-fb57-4a40-ab35-54bc3f3d661a" />
   
 <p align=center>
 	${\textsf{\color{#00ff00}☪︎ ִ ֶ֢࣪⋆ Mentos, Mentally, Lunar, Yang, Vee, Astro, Waxwell}}$
@@ -34,8 +34,17 @@ ${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}☪︎ ִ ֶ֢࣪⋆  Person ⋆ Ality ᶻ 𝗓 𐰁‧}}$</summary>
-	<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
--wip
+	<img width="2000<img width="3383" height="4247" alt="eae" src="https://github.com/user-attachments/assets/f8ceda9c-aecb-4c4c-9ea4-c44a71cf7bb1" />
+" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
+	${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
+	
+${\textsf{\color{#00ff00}───⋆⋅ I have a contigent self worth. (that means that my self worth relies on other peoples opinions) }}$
+
+${\textsf{\color{#00ff00}───⋆⋅ I can seem very childish to you at times belele }}$
+
+${\textsf{\color{#00ff00}───⋆⋅ I crave alot of attenion (Constantly) cuz of childhood agh }}$
+
+${\textsf{\color{#00ff00}───⋆⋅ I have a lack of empathy!!! keep this in mind as its very important so. i wont. really be able to comfort  }}$
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}───⋆⋅ DO ☾ NOT ☾ INTERACT ⋅⋆───}}$</summary>
@@ -56,3 +65,4 @@ ${\textsf{\color{#00FF00}ill add more when i draw more (ok ill add fanart too cu
 </table>
   </tr>
       </th>
+<img width="1080" height="832" alt="image" src="https://github.com/user-attachments/assets/64f475e0-d750-4ec8-a36e-01c638331ba9" />
