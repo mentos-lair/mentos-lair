@@ -59,9 +59,13 @@ ${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 	<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
 ${\textsf{\color{#ff0000}───⋆⋅ just a tw but this DOES kind of include sensitive topics }}$
 
-${\textsf{\color{#00ff00}───⋆⋅ Pxdophile, Homophobic, Anti-LGBTQ, Nxzi Sympathizer, Sexist, Misongyist, Ableist, Proshipper, Darkship(Incest, etc.) Rxpe jokes, 
-Anti-neo/xeno If you romanticize : Self harm, Rxpe, Sexual/Physical Assult, Abuse, Racism etc. / arguing about opinions, playing with others' feelings, 
-silent treatment after sum1 did smt wrong, guilt tripping, body shaming(real one) making a person as an example for something bad  }}$
+${\textsf{\color{#00ff00}───⋆⋅ Pxdophile, Homophobic, Anti-LGBTQ, Nxzi Sympathizer, Sexist, Misongyist, Ableist, Proshipper, Darkship(Incest, etc.) Rxpe jokes, }}$
+
+${\textsf{\color{#00ff00}Anti-neo/xeno If you romanticize : Self harm, Rxpe, Sexual/Physical Assult, Abuse, Racism etc. / arguing about opinions, }}$
+
+${\textsf{\color{#00ff00}playing with others' feelings, silent treatment after sum1 did smt wrong, guilt tripping, body shaming(non joking-ly) }}$
+
+${\textsf{\color{#00ff00} making a person as an example for something bad  }}$
 
 ${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
