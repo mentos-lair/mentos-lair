@@ -1,6 +1,5 @@
 <p align=center>
-${\textsf{\color{#FF0000}i was testing}}$
-	<img width="1000" height="1250" alt="eae" src="https://github.com/user-attachments/assets/060a382f-fb57-4a40-ab35-54bc3f3d661a" />
+	<img width="1200" height="1500" alt="eae" src="https://github.com/user-attachments/assets/188455e7-ddfc-4abe-8704-245ca9f92674" />
   
 <p align=center>
 	${\textsf{\color{#00ff00}☪︎ ִ ֶ֢࣪⋆ Mentos, Mentally, Lunar, Yang, Vee, Astro, Waxwell}}$
@@ -11,6 +10,8 @@ ${\textsf{\color{#00ff00}⋆｡˚ ☁︎ ˚｡⋆Minor! dni under 12(if making b
 ${\textsf{\color{#00ff00}‧₊˚⋆⁺₊⋅ feel uncomf with sharing my age unless if i know you- ‧₊˚⋆⁺₊⋅}}$
 <p align=center>
 ${\textsf{\color{#00ff00}‧₊˚⋆⁺₊⋅ proudly the canon son of mr. puzzles! gameshow proven canon since day 1.‧₊˚⋆⁺₊⋅}}$
+<p align=center>
+${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 <div align=center>
 <table>
   <tr>
@@ -30,6 +31,8 @@ ${\textsf{\color{#00ff00}───⋆⋅ im an artistt... and a gay-mer (gamer) 
 
 ${\textsf{\color{#00ff00}───⋆⋅ hungarian, but im way better in english, also learning german!!}}$
 
+${\textsf{\color{#00ff00}───⋆⋅ i make kandi yummm}}$
+
 ${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
 <details>
@@ -44,11 +47,21 @@ ${\textsf{\color{#00ff00}───⋆⋅ I can seem very childish to you at time
 ${\textsf{\color{#00ff00}───⋆⋅ I crave alot of attenion (Constantly) cuz of childhood agh }}$
 
 ${\textsf{\color{#00ff00}───⋆⋅ I have a lack of empathy!!! keep this in mind as its very important so. i wont. really be able to comfort  }}$
+
+${\textsf{\color{#00ff00}───⋆⋅ I get bored/tired of people easily and when i do i usually act distant -o-  }}$
+
+${\textsf{\color{#00ff00}───⋆⋅ I take alot of things unseriously, so actually telll me when something is /srs or not  }}$
+
+${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}───⋆⋅ DO ☾ NOT ☾ INTERACT ⋅⋆───}}$</summary>
 	<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
--wip
+${\textsf{\color{#ff0000}───⋆⋅ just a tw but this DOES kind of include sensitive topics }}$
+
+${\textsf{\color{#00ff00}───⋆⋅ Pxdophile, Homophobic, Anti-LGBTQ, Nxzi Sympathizer, Sexist, Misongyist, Ableist, Proshipper, Darkship(Incest, etc.) Rxpe jokes, Anti-neo/xeno If you romanticize : Self harm, Rxpe, Sexual/Physical Assult, Abuse, Racism etc. / arguing about opinions, playing with others' feelings, silent treatment after sum1 did smt wrong, guilt tripping, body shaming(real one) making a person as an example for something bad  }}$
+
+${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
 <details>
 <summary>${\textsf{\color{#00FF00}⋆｡˚ ☁︎ ˚｡⋆Gameshow ⋆ Art ｡˚☽˚｡⋆ }}$</summary>
@@ -56,10 +69,18 @@ ${\textsf{\color{#00ff00}───⋆⋅ I have a lack of empathy!!! keep this i
   
 me and my dad.. as rainbowtime.         |  bun bun (because i have no other art of me and my dad ok)
 :-------------------------:|:-------------------------:
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f6da715e-d6f7-4d9a-8336-b8fe9a479965" /> |  <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/31fe00c9-ce15-44c1-b2c0-a4782e8b958f" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/ce476fcc-abea-4a66-90ea-5c31cc2be626" /> |  <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/31fe00c9-ce15-44c1-b2c0-a4782e8b958f" />
 
 ${\textsf{\color{#00FF00}ill add more when i draw more (ok ill add fanart too cuz i like this)}}$
 
+${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
+</details>
+<details>
+<summary>${\textsf{\color{#00FF00}‧₊˚⋆⁺₊⋅ Fan ☾ doms ‧₊˚⋆⁺₊⋅ }}$</summary>
+<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
+DDLC,Roblox,Osu!,Minecraft,Poppy Playtime,FNF,Cr:OB,FNAF,Animal Hospital,Demonology,Murder Drones,Knights of Guinevere,Wii deleted you,Be chased by random stuff in an obby,BFDI,IFTF,HFJONE,KorFC,TNM,Eternal Towers Of Hell,Death in the box,Desert Bus,Block tales,Evade,Piggy,Local Insanity,Apeirophobia,3008,Pony Town,A broken Dream,Something evil will happen,Happy tree friends,Friday the 13th,DIVE!,Calling all villains, SMG4 (and more if i remember)
+
+${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
 </table>
   </tr>
