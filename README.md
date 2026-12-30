@@ -84,7 +84,10 @@ ${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 <details>
 <summary>${\textsf{\color{#00FF00}‧₊˚⋆⁺₊⋅ Fan ☾ doms ‧₊˚⋆⁺₊⋅ }}$</summary>
 <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/274141c2-6a79-4672-a113-a5a17f19d14d" />
-${\textsf{\color{#00ff00}DDLC,Roblox,Osu!,Minecraft,Poppy Playtime,FNF,Cr:OB,FNAF,Animal Hospital,Demonology,Murder Drones,Knights of Guinevere,Wii deleted you,Be chased by random stuff in an obby,BFDI,IFTF,HFJONE,KorFC,TNM,Eternal Towers Of Hell,Death in the box,Desert Bus,Block tales,Evade,Piggy,Local Insanity,Apeirophobia,3008,Pony Town,A broken Dream,Something evil will happen,Happy tree friends,Friday the 13th,DIVE!,Calling all villains, SMG4 (and more if i remember)  }}$
+${\textsf{\color{#00ff00}───⋆⋅DDLC,Roblox,Osu!,Minecraft,Poppy Playtime,FNF,Cr:OB,FNAF,Animal Hospital,Demonology,Murder Drones,Knights of Guinevere,  }}$
+${\textsf{\color{#00ff00}Wii deleted you,Be chased by random stuff in an obby,BFDI,IFTF,HFJONE,KorFC,TNM,Eternal Towers Of Hell,Death in the box,  }}$
+${\textsf{\color{#00ff00}Desert Bus,Block tales,Evade,Piggy,Local Insanity,Apeirophobia,3008,Pony Town,A broken Dream,Something evil will happen,  }}$
+${\textsf{\color{#00ff00}Happy tree friends,Friday the 13th,DIVE!,Calling all villains, SMG4 (and more if i remember)  }}$
 
 ${\textsf{\color{#00ff00}───⋆⋅☾⋅⋆───}}$
 </details>
