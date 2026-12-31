@@ -4,7 +4,7 @@
     <th>
 	<details>
 	<summary>${\textsf{\color{#00ff00}pony towns vee! }}$</summary>
-		@pt-everypony 
+		pt-everypony / will add others when im accepted YAY
 </details>
 </table>
   </tr>
