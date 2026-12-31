@@ -13,7 +13,8 @@
 
 <p align=center>
 	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=00FF00&width=500&lines=hold+onto+Me+this+time...+;please." alt="Typing SVG" /></a>
-	${\textsf{\color{#00ff00}☪︎ ִ ֶ֢࣪⋆ Mentos, Mentally, Lunar, Yang, Vee, Astro, Waxwell}}$
+<p align=center>
+${\textsf{\color{#00ff00}☪︎ ִ ֶ֢࣪⋆ Mentos, Mentally, Lunar, Yang, Vee, Astro, Waxwell}}$
 ${\textsf{\color{#00ff00}───⋆⋅he/him/his ₊˚⋆⁺₊ they/them/their ₊˚⋆⁺₊ tv/tvs/tvself ₊˚⋆⁺₊ eclipse/eclipses/eclipseself ₊˚⋆⁺₊ moon/moons/moonself⋅⋆───}}$
 <p align=center>
 ${\textsf{\color{#00ff00}⋆｡˚ ☁︎ ˚｡⋆Minor! dni under 12(if making brainrot jokes) ｡˚☽˚｡⋆ }}$
