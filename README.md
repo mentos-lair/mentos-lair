@@ -1,7 +1,18 @@
-<p align=center>
+<div align=center>
+<table>
+  <tr>
+    <th>
+	<details>
+	<summary>${\textsf{\color{#00ff00}pony towns vee! }}$</summary>
+		@pt-everypony 
+</details>
+</table>
+  </tr>
+      </th>
 	<img width="1200" height="1500" alt="eae" src="https://github.com/user-attachments/assets/188455e7-ddfc-4abe-8704-245ca9f92674" />
-  
+
 <p align=center>
+	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&color=00FF00&width=500&lines=hold+onto+Me+this+time...+;please." alt="Typing SVG" /></a>
 	${\textsf{\color{#00ff00}☪︎ ִ ֶ֢࣪⋆ Mentos, Mentally, Lunar, Yang, Vee, Astro, Waxwell}}$
 ${\textsf{\color{#00ff00}───⋆⋅he/him/his ₊˚⋆⁺₊ they/them/their ₊˚⋆⁺₊ tv/tvs/tvself ₊˚⋆⁺₊ eclipse/eclipses/eclipseself ₊˚⋆⁺₊ moon/moons/moonself⋅⋆───}}$
 <p align=center>
