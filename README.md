@@ -4,7 +4,7 @@
     <th>
 	<details>
 	<summary>${\textsf{\color{#00ff00}pony towns vee! }}$</summary>
-		pt-everypony / will add others when im accepted YAY
+		<a href="https://github.com/pt-everypony">pt-everypony</a> / will add others when im accepted YAY
 </details>
 </table>
   </tr>
